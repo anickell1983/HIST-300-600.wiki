@@ -5,3 +5,5 @@ H-Net Digitial Humanities Hub
 Open Refine 
 
 [https://openrefine.org/](https://openrefine.org/)
+
+[Follow Open Refine on Git Hub](https://github.com/OpenRefine/)
