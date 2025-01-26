@@ -1,4 +1,4 @@
-# Delve into the fundamental concepts of Digital Humanities, exploring its interdisciplinary nature and its impact on research methodologies and scholarly practices. Understand how technology is reshaping the study of humanities disciplines.
+Delve into the fundamental concepts of Digital Humanities, exploring its interdisciplinary nature and its impact on research methodologies and scholarly practices. Understand how technology is reshaping the study of humanities disciplines.
 
 ***
 
