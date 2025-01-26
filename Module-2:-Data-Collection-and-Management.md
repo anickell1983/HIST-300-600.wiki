@@ -28,9 +28,7 @@ Part 2: https://use.vg/8u6xEK
 
 Part 3: https://use.vg/3DPvYo
 
-Optional: Open Refine Walkthrough: https://use.vg/NaZE8h 
-
-_The video instructions for the OpenRefine activity are posted below. If you feel comfortable following the written instructions, this is the preferred method (as you are practicing learning DH from posted instructions); however, I recorded myself working through it just in case you get hung up along the way._
+Optional: Open Refine Walkthrough: https://use.vg/NaZE8h. _The video instructions for the OpenRefine activity are posted below. If you feel comfortable following the written instructions, this is the preferred method (as you are practicing learning DH from posted instructions); however, I recorded myself working through it just in case you get hung up along the way._
 
 Complete the Excel Spreadsheet and OpenRefine Exercises (See the Lectures): 
 
