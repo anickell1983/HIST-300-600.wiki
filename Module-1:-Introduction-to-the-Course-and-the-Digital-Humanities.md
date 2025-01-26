@@ -42,7 +42,7 @@ Complete the Discussion Activity: "Articulating the Values of and Leveraging Dig
 
 ### Command Line Intro (Week One)
 
-Watch the Command Line #1 Video, [https://use.vg/lsgpkL](https://use.vg/lsgpkL)
+Watch the Command Line #1 Video, [https://use.vg/lsgpkL](https://use.vg/lsgpkL).
 
 If you want to access the original Jesse Showalter video sans my commentary, you can do so here: https://www.youtube.com/watch?v=5XgBd6rjuDQ. We are doing the first half this week and the second half next week. 
 
@@ -66,7 +66,7 @@ Watch the Digital Humanities in Practice Video, [https://use.vg/zbkGc1](https://
 
 ### Command Line Intro (Week Two)
 
-Watch the Command Line #2 Video, [https://use.vg/JBn22L](https://use.vg/JBn22L)
+Watch the Command Line #2 Video, [https://use.vg/JBn22L](https://use.vg/JBn22L).
 
 If you would like to access the original Jesse Showalter video sans my commentary, you can do so here: https://www.youtube.com/watch?v=5XgBd6rjuDQ. We did the first half last week and are completing the second half this week. 
 
