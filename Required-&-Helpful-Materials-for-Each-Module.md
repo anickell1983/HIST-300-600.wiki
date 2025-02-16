@@ -95,8 +95,6 @@ https://docs.github.com/en/repositories/working-with-files/managing-files/adding
 
 ## Voyant 
 
-This link will take you to Voyant, which you can use online.
-
 [https://voyant-tools.org/](https://voyant-tools.org/)
 
 ## Voyant Tools GitHub
