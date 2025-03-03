@@ -122,3 +122,25 @@ I will walk through how to install Pandas in the video. However, the full docume
 [https://github.com/anickell1983/HIST-300-600/blob/main/titanic.csv](https://github.com/anickell1983/HIST-300-600/blob/main/titanic.csv)
 
 ***
+
+# Module 4: Data Visualization 
+
+***
+
+## Tableau
+
+[Tableau](https://www.tableau.com/trial/tableau-software?d=7013y000002ExxpAAC&nc=7013y000002EykIAAS&utm_content=7013y000002ExxpAAC&utm_source=google&utm_medium=paid_search&utm_campaign=21198912846&utm_adgroup=159894453726&utm_term=tableau&utm_matchtype=e&gad_source=1&gclid=Cj0KCQiAvbm7BhC5ARIsAFjwNHvzHvD6D6liVp_5V-W7ynktgpHOiT_ya9IytKPU_kyd-jzCqHlHOpQaAs88EALw_wcB&gclsrc=aw.ds)
+
+## Tableau Cloud Sign-In 
+
+[https://sso.online.tableau.com/public/login](https://sso.online.tableau.com/public/login)
+
+## Tableau: Student and Instructor Accounts (Free) 
+
+[https://www.tableau.com/community/academic](https://www.tableau.com/community/academic)
+
+## Pandas Documentation 
+
+[ https://pandas.pydata.org/docs/user_guide/index.html]( https://pandas.pydata.org/docs/user_guide/index.html) (See: Chart Visualization and Table Visualization) 
+
+_You do not have the read the entire documentation. View the Pandas Documentation for specific types of charts. Be sure to select the best tables/graphs/charts for your data set._ 
