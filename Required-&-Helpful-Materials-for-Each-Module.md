@@ -144,3 +144,48 @@ I will walk through how to install Pandas in the video. However, the full docume
 [ https://pandas.pydata.org/docs/user_guide/index.html]( https://pandas.pydata.org/docs/user_guide/index.html) (See: Chart Visualization and Table Visualization) 
 
 _You do not have the read the entire documentation. View the Pandas Documentation for specific types of charts. Be sure to select the best tables/graphs/charts for your data set._ 
+
+***
+
+# Module 5: Digital Archiving & Public Interfacing
+
+***
+
+## Omeka
+
+Sign up for free Omeka.net account or Download Omeka Classic (Optional with Private Hosting).
+
+[https://omeka.org/](https://omeka.org/)
+
+## Open AI (ChatGPT) 
+
+Create an OpenAI account and authorize it on your GitHub.
+
+[https://openai.com/index/chatgpt/](https://openai.com/index/chatgpt/)
+
+***
+
+# Module 6: GIS & Mapping Technologies
+
+***
+
+## QGIS
+
+Download QGIS
+
+[https://www.qgis.org/](https://www.qgis.org/)
+
+## ArcGIS StoryMap
+
+Create an ArcGIS online account.
+
+[https://www.arcgis.com/index.html](https://www.arcgis.com/index.html)
+
+## ArcGISStoryMap
+
+Use the same log in as your ArcGIS Online account.
+
+[https://storymaps.arcgis.com/stories](https://storymaps.arcgis.com/stories)
+
+***
+
